@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="JARVIS — your personal digital assistant">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/styles.css">
+  <title>JARVIS // Personal Assistant</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">J</div>
+        <div><div class="brand-name">J.A.R.V.I.S.</div><div class="brand-sub">PERSONAL INTELLIGENCE SYSTEM</div></div>
+      </div>
+      <div class="status"><span id="statusDot" class="dot"></span><span id="statusText">LOCAL SYSTEM READY</span></div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow">DIGITAL EDITION <span>•</span> V1.0</div>
+        <div class="core-wrap">
+          <div class="core-ring ring-one"></div><div class="core-ring ring-two"></div>
+          <div class="core"><div class="core-inner">J</div></div>
+        </div>
+        <h1>Good day, <span>Sir.</span></h1>
+        <p class="hero-copy">Your assistant is standing by.</p>
+        <div class="mode-pill"><span class="pulse"></span><span id="modeLabel">HYBRID MODE · LOCAL READY</span></div>
+      </section>
+
+      <section class="dashboard">
+        <div class="panel quick-panel">
+          <div class="panel-heading"><span>QUICK COMMANDS</span><span class="panel-index">01 / CONTROL</span></div>
+          <div class="quick-grid">
+            <button class="quick" data-command="What time is it?"><span>◷</span>Time</button>
+            <button class="quick" data-command="Show my tasks"><span>▤</span>Tasks</button>
+            <button class="quick" data-command="Activate study mode"><span>⌁</span>Study mode</button>
+            <button class="quick" data-command="Help"><span>＋</span>Help</button>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-heading"><span>PERSONAL ORGANIZER</span><span class="panel-index">02 / MEMORY</span></div>
+          <div class="organizer-grid">
+            <div class="stat"><div class="stat-label">PENDING TASKS</div><div class="stat-value" id="taskCount">0</div></div>
+            <div class="stat"><div class="stat-label">SAVED NOTES</div><div class="stat-value" id="noteCount">0</div></div>
+          </div>
+          <div class="task-preview" id="taskPreview">No tasks saved. Ask JARVIS to add one.</div>
+        </div>
+      </section>
+
+      <section class="panel chat-panel">
+        <div class="panel-heading"><span>JARVIS INTERFACE</span><span class="panel-index">03 / COMMUNICATION</span></div>
+        <div class="messages" id="messages" aria-live="polite">
+          <div class="message assistant"><div class="avatar">J</div><div class="bubble"><div class="sender">JARVIS <span>LOCAL CORE</span></div>Systems online, Sir. I can manage basic tasks and notes offline. When a connection is available, I can use the online AI service for broader conversation.</div></div>
+        </div>
+        <div class="composer">
+          <button id="micButton" class="icon-button" aria-label="Start voice input" title="Voice input">⌁</button>
+          <input id="messageInput" type="text" autocomplete="off" placeholder="Give JARVIS a command, Sir..." aria-label="Message JARVIS">
+          <button id="sendButton" class="send-button">SEND ↗</button>
+        </div>
+        <div class="composer-hint" id="voiceHint">Enter to send · Microphone support depends on your browser</div>
+      </section>
+
+      <footer>JARVIS DIGITAL V1.0 <span>•</span> LOCAL-FIRST PERSONAL ASSISTANT</footer>
+    </main>
+  </div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
